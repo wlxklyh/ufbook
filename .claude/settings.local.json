@@ -19,7 +19,9 @@
       "Bash(python check_images.py:*)",
       "Bash(python fix_image_paths.py:*)",
       "Bash(git reset:*)",
-      "Bash(git rm:*)"
+      "Bash(git rm:*)",
+      "Bash(test:*)",
+      "Bash(python:*)"
     ]
   }
 }
